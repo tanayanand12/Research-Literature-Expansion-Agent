@@ -1,0 +1,2 @@
+# Research-Literature-Expansion-Agent
+Multi‑Strategy Agentic Retrieval for Biomedical Literature  This repository implements a multi‑strategy agentic retrieval system that automates comprehensive biomedical literature mapping. It decomposes seed queries into sub‑topics, executes parallelised searches across PubMed and ClinicalTrials.gov, applies FAISS semantic reranking, and recursively expands the search space using extracted keywords from top‑ranked results. The system maps both foundational and frontier literature automatically.
